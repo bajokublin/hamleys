@@ -1,0 +1,32 @@
+.forma{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin-top: 80px;
+}
+form{
+    background-color: rgb(227, 180, 190);
+    padding: 30px;
+    border: 3px solid crimson;
+    border-radius: 25px;
+    box-shadow: -2px 2px black;
+}
+input{
+    border: 1px solid crimson;
+    border-radius: 25px;
+
+}
+#butoni{
+    background-color: crimson;
+    border: 2px solid white;
+    width: 100px;
+    margin-left: 30px;
+    color: white;
+}
+#butoni:hover{
+background-color: white;
+color: crimson;
+border-color: crimson;
+cursor: pointer;
+}
